@@ -1,0 +1,85 @@
+{
+    "dataset": "Synthetic labelled prototype samples",
+    "total_samples": 60,
+    "training_samples": 45,
+    "testing_samples": 15,
+    "categories": [
+        "Archive",
+        "Document",
+        "Image",
+        "Text"
+    ],
+    "accuracy": 1.0,
+    "classification_report": {
+        "Archive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "Image": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+        },
+        "Text": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 15.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 15.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            3,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            3,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            6,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            3
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "Archive",
+        "Document",
+        "Image",
+        "Text"
+    ],
+    "random_state": 42
+}

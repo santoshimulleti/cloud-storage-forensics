@@ -1,0 +1,4 @@
+Cloud Forensic Training Sample 6
+Evidence ID: TXT-006
+This is a labelled text artifact.
+Used for prototype ML classification.

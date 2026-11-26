@@ -1,0 +1,4 @@
+Cloud Forensic Training Sample 11
+Evidence ID: TXT-011
+This is a labelled text artifact.
+Used for prototype ML classification.
